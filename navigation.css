@@ -1,0 +1,6 @@
+.navbar .nav-link-custom{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:9px 13px;font-size:12px;font-weight:500!important;white-space:nowrap;border:1px solid transparent;border-radius:8px;transition:background .2s,color .2s,border-color .2s}
+.navbar .nav-link-custom:not(.active):hover{background:#ffffff0d;color:#a8c8ff!important;border-color:#ffffff14;transform:none}
+.navbar .nav-link-custom.active{background:#4d8dff1f;color:#b7d1ff!important;border-color:#4d8dff4d}
+.navbar .nav-link-custom[href="#ContactMe"]{margin-left:13px;border-color:#6982a64d;background:#ffffff05}
+.navbar .nav-link-custom[href="#ContactMe"]:hover,.navbar .nav-link-custom[href="#ContactMe"].active{background:#4d8dff;color:#101b2e!important;border-color:#4d8dff}
+@media(max-width:991px){.navbar-collapse .d-flex{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px!important;width:100%;padding:8px 0 12px}.navbar .nav-link-custom{justify-content:flex-start;padding:12px 15px;font-size:13px;background:#ffffff04;border-color:#ffffff08}.navbar .nav-link-custom[href="#ContactMe"]{margin-left:0}}

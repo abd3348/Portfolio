@@ -1,0 +1,25 @@
+/* A slow highlight contained inside the blue hero elements. */
+.main1 h1>span,.main1 .hero-eyebrow{
+  background:linear-gradient(110deg,#4d8dff 0%,#4d8dff 40%,#eaf3ff 48%,#ffffff 50%,#9ec4ff 53%,#4d8dff 61%,#4d8dff 100%);
+  background-size:300% 100%;background-position:100% 0;
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:hero-blue-shine 7s ease-in-out infinite;
+}
+.main1 .hero-eyebrow{background-image:linear-gradient(110deg,#8bb4ff 0%,#8bb4ff 40%,#ffffff 50%,#8bb4ff 61%,#8bb4ff 100%);animation-delay:1.2s}
+.main1 .text1 .hero-cta .primary-cta{position:relative;isolation:isolate;overflow:hidden}
+.main1 .text1 .hero-cta .primary-cta::after{
+  content:'';position:absolute;inset:-20% auto -20% -65%;width:45%;
+  background:linear-gradient(90deg,transparent,#ffffff45,#ffffff85,transparent);
+  transform:skewX(-20deg);pointer-events:none;animation:hero-button-shine 7s ease-in-out infinite;
+}
+.main1 .interactive-portrait::after{
+  content:'';position:absolute;inset:7px;border-radius:50%;padding:3px;
+  background:conic-gradient(from 0deg,transparent 0deg,transparent 285deg,#9ec4ff88 310deg,#ffffffd9 328deg,transparent 348deg);
+  -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);
+  -webkit-mask-composite:xor;mask-composite:exclude;
+  pointer-events:none;z-index:2;animation:hero-ring-shine 9s linear infinite;
+}
+@keyframes hero-blue-shine{0%,28%{background-position:100% 0}65%,100%{background-position:0% 0}}
+@keyframes hero-button-shine{0%,35%{left:-65%;opacity:0}39%{opacity:1}65%{left:135%;opacity:1}66%,100%{left:135%;opacity:0}}
+@keyframes hero-ring-shine{to{rotate:360deg}}
+@media(prefers-reduced-motion:reduce){.main1 h1>span,.main1 .hero-eyebrow{animation:none;background:none;color:#8bb4ff}.main1 .text1 .hero-cta .primary-cta::after,.main1 .interactive-portrait::after{animation:none;display:none}}

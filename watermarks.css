@@ -1,0 +1,10 @@
+.se-watermarked{position:relative;isolation:isolate;overflow:clip}
+.se-watermarked>.se-watermark{position:absolute;z-index:-1;top:12px;right:3%;color:transparent;-webkit-text-stroke:1.4px #245ab340;font-family:Poppins,Arial,sans-serif;font-size:clamp(180px,24vw,340px);font-weight:700;letter-spacing:-.06em;line-height:1;pointer-events:none;user-select:none;white-space:nowrap}
+:is(.main1,.projects,.main3,footer).se-watermarked>.se-watermark{-webkit-text-stroke-color:#a5c5fa24}
+.main1.se-watermarked>.se-watermark{top:auto;right:2%;bottom:-35px;font-size:clamp(230px,32vw,460px)}
+.about-section.se-watermarked>.se-watermark,#skills.se-watermarked>.se-watermark{right:auto;left:2%;top:auto;bottom:-24px}
+#experience.se-watermarked>.se-watermark{top:5px;right:5%}
+#ContactMe.se-watermarked>.se-watermark{top:auto;bottom:-25px}
+@media(max-width:700px){.se-watermarked>.se-watermark{font-size:190px;right:10px;top:10px;-webkit-text-stroke-color:#245ab334}.main1.se-watermarked>.se-watermark{font-size:260px;bottom:-15px}:is(.main1,.projects,.main3,footer).se-watermarked>.se-watermark{-webkit-text-stroke-color:#a5c5fa20}}
+
+
